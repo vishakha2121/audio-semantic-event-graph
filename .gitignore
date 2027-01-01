@@ -42023,13 +42023,3 @@ eggs/
 lib/
 lib64/
 parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-.pytest_cache/
-.coverage
-htmlcov/
-.tox/
